@@ -19,6 +19,14 @@ A native Android photo cleaner built with **Kotlin**, **Jetpack Compose**, and *
 - **Media:** `MediaStore` + Scoped Storage (`READ_MEDIA_IMAGES`, `READ_MEDIA_VISUAL_USER_SELECTED`)
 - **Images:** Coil (`coil-compose`)
 
+## Download APK
+
+Grab the ready-to-install APK from the **[GitHub Releases](https://github.com/sidharthtripathi/SwipeClean/releases/latest)** page:
+
+1. Download `SwipeClean-v1.0.0.apk` on your Android phone.
+2. Open it and allow **Install unknown apps** if prompted.
+3. Launch **SwipeClean** and grant photo access.
+
 ## Build
 
 Open the project in Android Studio, or run from the terminal:
